@@ -54,7 +54,7 @@ Projeto de gerenciamento financeiro pessoal, desenvolvido com foco em ajudar usu
 Projeto de integração de sistemas de saúde, idealizado para facilitar a comunicação e o compartilhamento de informações entre unidades e sistemas.
 
 ### 💻 BSL Consulting
-Iniciativa voltada à consultoria em Tecnologia da Informação e Inteligência Artificial, com foco em soluções digitais, desenvolvimento de sites e automações.
+Iniciativa voltada à consultoria em Tecnologia da Informação e Inteligência Artificial, com foco em soluções digitais, desenvolvimento de sites e automações. Link: https://bsl.inf.br/
 
 > Os projetos são apresentados como trabalhos em desenvolvimento/portfólio. Consulte cada repositório para conferir seu estágio atual, tecnologias utilizadas e funcionalidades implementadas.
 
