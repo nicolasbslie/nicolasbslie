@@ -48,7 +48,7 @@ I am currently studying Systems Development at **IFSUL**, while continuing to im
 ## 🚀 Projetos em destaque | Featured projects
 
 ### 💰 EcoSpending
-Projeto de gerenciamento financeiro pessoal, desenvolvido com foco em ajudar usuários a acompanhar receitas, despesas e saldo, além de oferecer conteúdo educativo sobre finanças.
+Projeto de gerenciamento financeiro pessoal, desenvolvido com foco em ajudar usuários a acompanhar receitas, despesas e saldo, além de oferecer conteúdo educativo sobre finanças. Link: https://projetointegrador-frontend.vercel.app/assets/pages/login.html
 
 ### 🏥 Conecta Saúde
 Projeto de integração de sistemas de saúde, idealizado para facilitar a comunicação e o compartilhamento de informações entre unidades e sistemas.
